@@ -1,0 +1,5 @@
+node_modules/
+ingest/protocols.gen.json
+ingest/*.pdf
+*.log
+.DS_Store
